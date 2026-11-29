@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<div class="card" style="max-width:480px;margin:auto"><div class="emoji" style="font-size:110px">{{ p.emoji }}</div>
+<h1>{{ p.name }}</h1><p>{{ p.description }}</p><p class="price">₹{{ p.price }}</p>
+<form method="post" action="{% url 'cart_add' p.pk %}">{% csrf_token %}<button class="btn">Add to cart</button></form>
+<p><a href="{% url 'home' %}">← Back to products</a></p></div>{% endblock %}

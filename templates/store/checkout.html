@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<div class="box"><h1>Checkout</h1><p>{{ items|length }} item(s) · Total <b>₹{{ total }}</b></p>
+<form method="post">{% csrf_token %}<label>Delivery address</label>
+<textarea name="address" rows="4" required></textarea><button class="btn">Place order</button></form></div>{% endblock %}

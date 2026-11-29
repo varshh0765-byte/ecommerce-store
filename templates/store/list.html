@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<h1>Our Products</h1>
+<div class="grid">{% for p in products %}<div class="card">
+<div class="emoji">{{ p.emoji }}</div><h3>{{ p.name }}</h3><p class="price">₹{{ p.price }}</p>
+<a class="btn grey" href="{% url 'detail' p.pk %}">View details</a></div>
+{% empty %}<p>No products yet. Run the seed command.</p>{% endfor %}</div>{% endblock %}

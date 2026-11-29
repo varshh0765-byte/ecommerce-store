@@ -56,27 +56,27 @@ The app starts on port 8000. In GitHub Codespaces, click **Open in Browser** whe
 
 **Home page with product listing**
 
-![Home page with product listing](screenshots/1-home.png.png)
+![Home page with product listing](Screenshots/1-home.png.png)
 
 **Product details page**
 
-![Product details page](screenshots/2-details.png.png)
+![Product details page](Screenshots/2-details.png.png)
 
 **Shopping cart**
 
-![Shopping cart](screenshots/3-cart.png.png)
+![Shopping cart](Screenshots/3-cart.png.png)
 
 **Checkout**
 
-![Checkout](screenshots/4-checkout.png.png)
+![Checkout](Screenshots/4-checkout.png.png)
 
 **My Orders page**
 
-![My Orders page](screenshots/5-orders.png.png)
+![My Orders page](Screenshots/5-orders.png.png)
 
 **Registration page**
 
-![Registration page](screenshots/6-register.png.png)
+![Registration page](Screenshots/6-register.png.png)
 
 ## What I Learned
 

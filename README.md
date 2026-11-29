@@ -10,6 +10,7 @@ python manage.py migrate
 python manage.py seed
 python manage.py runserver
 ```
-Open http://127.0.0.1:8000. Admin panel: /admin (create admin with `python manage.py createsuperuser`).
+After running the command above, the app opens on port 8000 (http://127.0.0.1:8000 on a local machine).
+Admin panel: /admin (create admin with `python manage.py createsuperuser`).
 
 Tech: HTML, CSS, JavaScript, Django (Python), SQLite.

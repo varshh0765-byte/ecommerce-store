@@ -1,5 +1,3 @@
-# MiniShop: Simple E-commerce Store (Django)
-
 # MiniShop: E-commerce Store
 
 A simple online store where users can browse products, add them to a cart and place orders.
@@ -58,27 +56,27 @@ The app starts on port 8000. In GitHub Codespaces, click **Open in Browser** whe
 
 **Home page with product listing**
 
-![Home page with product listing](screenshots/1-home.png)
+![Home page with product listing](screenshots/1-home.png.png)
 
 **Product details page**
 
-![Product details page](screenshots/2-details.png)
+![Product details page](screenshots/2-details.png.png)
 
 **Shopping cart**
 
-![Shopping cart](screenshots/3-cart.png)
+![Shopping cart](screenshots/3-cart.png.png)
 
 **Checkout**
 
-![Checkout](screenshots/4-checkout.png)
+![Checkout](screenshots/4-checkout.png.png)
 
 **My Orders page**
 
-![My Orders page](screenshots/5-orders.png)
+![My Orders page](screenshots/5-orders.png.png)
 
 **Registration page**
 
-![Registration page](screenshots/6-register.png)
+![Registration page](screenshots/6-register.png.png)
 
 ## What I Learned
 
@@ -86,4 +84,3 @@ The app starts on port 8000. In GitHub Codespaces, click **Open in Browser** whe
 - Designing a relational database and connecting it to the app.
 - Implementing user authentication and protecting pages that need login.
 - Running and testing a project in GitHub Codespaces and publishing it on GitHub.
-
